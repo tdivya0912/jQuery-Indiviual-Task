@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Politeknik Seberang Perai</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  
+  <link rel="stylesheet" href="styles.css">
+
+  
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+  
+    <header class="page-header">
+      <h1>CONTACT US WITH JQUERY</h1>
+    </header>
+
+
+  <div class="logo-section">
+    <img src="logopsp.png" alt="Politeknik Seberang Perai Logo" class="logo">
+    <p class="subtitle">Your connection to Politeknik Seberang Perai starts here!</p>
+  </div>
+
+  
+  <div class="nav-buttons">
+    <button><i class="fa-solid fa-circle-info"></i> About Us</button>
+    <button><i class="fa-solid fa-briefcase"></i> Our Services</button>
+    <button><i class="fa-solid fa-pen-to-square"></i> Registration Form</button>
+    <button class="active"><i class="fa-solid fa-address-book"></i> Contact Us</button>
+  </div>
+
+  
+  <div class="contact-box">
+    <h2>Contact Information</h2>
+    <button id="toggle-contact" class="toggle-btn">Show / Hide Contact Details</button>
+
+    
+    <div class="contact-item">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span>
+    <strong>WhatsApp:</strong>
+    <a href="https://wa.me/60174693317?text=Hello%20Politeknik%20Seberang%20Perai!" target="_blank">
+      Send a WhatsApp message
+    </a>
+  </span>
+</div>
+
+
+    <div class="contact-item">
+      <i class="fa-solid fa-phone"></i>
+      <span><strong>Call:</strong> +60 17-469 3317</span>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-envelope"></i>
+      <span><strong>Email:</strong> <a href="mailto:tdivya0912@gmail.com">tdivya0912@gmail.com</a></span>
+    </div>
+
+    <div class="contact-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <span>
+        <strong>Address:</strong><br>
+        Politeknik Seberang Perai,<br>
+        Jalan Permatang Pauh,<br>
+        13500 Permatang Pauh,<br>
+        Pulau Pinang, Malaysia.
+      </span>
+    </div>
+  </div>
+
+  
+  <div class="social-section">
+    <a href="https://facebook.com" target="_blank" class="fb"><i class="fa-brands fa-facebook-f"></i> Add Us On Facebook</a>
+    <a href="https://twitter.com" target="_blank" class="tw"><i class="fa-brands fa-twitter"></i> Add Us On Twitter</a>
+    <a href="https://instagram.com" target="_blank" class="ig"><i class="fa-brands fa-instagram"></i> Add Us On Instagram</a>
+  </div>
+
+  
+  <footer>
+    <p>© </span> DIVYA_F2003_DFK20013</p>
+  </footer>
+
+  
+  <script>
+    
+    $(document).ready(function() {
+      
+      
+      $("#toggle-contact").on("click", function() {
+        $("#contact-details").slideToggle(300); 
+      });
+
+      
+      $("#toggle-contact").on("click", function() {
+        $(this).text($(this).text() === "Hide Contact Details" ? "Show Contact Details" : "Hide Contact Details");
+      });
+
+    });
+  </script>
+</body>
+</html>
+
